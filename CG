@@ -3,5 +3,5 @@ git add .
 git commit -m "Ready for deploy"
 git branch -M main
 # Replace YOUR_USERNAME below with your actual GitHub username
-git remote add origin https://github.com/YOUR_USERNAME/centr-gold.git
+git remote add origin https://github.com/PeterVanRoste/centr-gold.git
 git push -u origin main
